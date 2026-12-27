@@ -31,8 +31,7 @@ fix. Interested in open source, and in publishing work worth reading.
 
 `React` · `Next.js` · `Python` · `Java` · `C++` · `Linux`
 
-<a href="mailto:hzitouni251@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-email-dark.svg"><img src="assets/button-email-light.svg" height="52" alt="Email — hzitouni251@gmail.com"></picture></a>
-<a href="https://instagram.com/_vergel__"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-instagram-dark.svg"><img src="assets/button-instagram-light.svg" height="52" alt="Instagram — @_vergel__"></picture></a>
+<a href="https://instagram.com/_vergel___"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-instagram-dark.svg"><img src="assets/button-instagram-light.svg" height="52" alt="Instagram — @_vergel___"></picture></a>
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/footer-phone-dark.svg">
